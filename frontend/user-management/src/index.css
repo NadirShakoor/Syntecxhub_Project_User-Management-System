@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.orbitron-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  
+  /* Gradient Text */
+  background: linear-gradient(90deg, #60a5fa, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Glow Effect */
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.6),
+               0 0 20px rgba(59, 130, 246, 0.4);
+
+  transition: all 0.3s ease;
+}
